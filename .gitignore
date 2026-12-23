@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Environment & secrets
+.env
+
+# Local databases & vector stores
+data/chroma_db/
+data/*.db
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
